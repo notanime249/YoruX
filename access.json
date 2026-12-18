@@ -1,6 +1,8 @@
 {
   "maintenance": false,
   "message": "",
-  "whitelist": [],
+  "whitelist": [
+    "monkeydluffypanos"
+  ],
   "blacklist": []
 }
