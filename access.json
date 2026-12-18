@@ -2,7 +2,10 @@
   "maintenance": false,
   "message": "",
   "whitelist": [
-    "monkeydluffypanos"
+    "monkeydluffypanos",
+    "yeblep16"
   ],
-  "blacklist": []
+  "blacklist": [],
+  "whitelist_until": {},
+  "blacklist_until": {}
 }
