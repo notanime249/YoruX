@@ -1,6 +1,6 @@
 {
   "maintenance": false,
-  "message": "hey",
+  "message": "hello guys",
   "whitelist": [
     "monkeydluffypanos",
     "sanic_kingz",
@@ -10,5 +10,6 @@
   ],
   "blacklist": [],
   "whitelist_until": {},
-  "blacklist_until": {}
+  "blacklist_until": {},
+  "locked": false
 }
