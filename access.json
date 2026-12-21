@@ -1,15 +1,14 @@
 {
-    "maintenance": false,
-    "message": "hey",
-    "whitelist": [
-        "monkeydluffypanos",
-        "yeblep16",
-        "sanic_kingz",
-        "coldmode123",
-        "allmy_fellas123456",
-        "jsjzsjzbnks"
-    ],
-    "blacklist": [],
-    "whitelist_until": {},
-    "blacklist_until": {}
+  "maintenance": false,
+  "message": "hey",
+  "whitelist": [
+    "monkeydluffypanos",
+    "sanic_kingz",
+    "coldmode123",
+    "allmy_fellas123456",
+    "jsjzsjzbnks"
+  ],
+  "blacklist": [],
+  "whitelist_until": {},
+  "blacklist_until": {}
 }
